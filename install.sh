@@ -9,4 +9,6 @@ fi
 
 cd "$(dirname "$0")"
 
-stow home
+# Refresh existing links and add links for newly managed files/configs.
+# This also lets renamed configs (such as nvim -> nvim_lazy) switch cleanly.
+stow --restow home
